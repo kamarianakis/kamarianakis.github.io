@@ -1,0 +1,779 @@
+[
+  {
+    "slug": "2026-one-algebra-for-all-phil-trans",
+    "title": "One algebra for all: Geometric Algebra methods for neurosymbolic XR scene authoring, animation and neural rendering",
+    "authors": [
+      "Manos Kamarianakis",
+      "Antonis Protopsaltis",
+      "George Papagiannakis"
+    ],
+    "date": "2026-08-01",
+    "type": "journal",
+    "featured": true,
+    "venue": "Philosophical Transactions of the Royal Society A, vol. 384, issue 2326, 20250109",
+    "doi": "10.1098/rsta.2025.0109",
+    "url": "https://doi.org/10.1098/rsta.2025.0109",
+    "preprint": "One_Algebra_for_All.pdf",
+    "abstract": "This position paper delves into the transformative role of Geometric Algebra (GA) in advancing specific areas of Computer Graphics (CG) and Extended Reality (XR), particularly in character animation, rendering, rigging, neural rendering, and generative AI-driven scene editing. Common CG algorithms require handling rotations, translations, and dilations (uniform scalings) in operations such as object rendering, rigged model animation, soft-body deformation, and XR simulations. Traditional representation forms such as matrices, quaternions, and vectors often introduce limitations in precision and performance. Recent breakthroughs in the use of GA suggest it can significantly enhance these processes by encapsulating geometric forms and transformations into uniform algebraic expressions. Furthermore, we explore how GA can serve as a unifying mathematical substrate for neurosymbolic XR scene authoring, bridging learned neural representations and explicit geometric reasoning."
+  },
+  {
+    "slug": "2026-synthetic-worlds-to-situated-action-engage",
+    "title": "From Synthetic Worlds to Situated Action: Multi-Agent Grounding and CGA-Based Spatial Reasoning for VR Training",
+    "authors": [
+      "Mike Kentros",
+      "Manos Kamarianakis",
+      "George Papagiannakis"
+    ],
+    "date": "2026-07-01",
+    "type": "conference",
+    "venue": "CGI 2026 ENGAGE Workshop, London (to appear). <ins>Geometric Algebra Computing Award</ins>"
+  },
+  {
+    "slug": "2026-cga-llm-scene-editing-engage",
+    "title": "Conformal Geometric Algebra as a Symbolic Interface for LLM-Driven 3D Scene Editing",
+    "authors": [
+      "Manos Kamarianakis",
+      "Pandelis Sofianos",
+      "George Papagiannakis"
+    ],
+    "date": "2026-07-01",
+    "type": "conference",
+    "featured": true,
+    "venue": "CGI 2026 ENGAGE Workshop (to appear)",
+    "url": "https://arxiv.org/abs/2605.16308",
+    "preprint": "CGA_LLM_Scene_Editing.pdf",
+    "abstract": "What symbolic format should an LLM emit to perform reliable 3D scene editing from natural language, and does algebraic structure contribute beyond compact syntax? We study this question using Conformal Geometric Algebra (CGA) as a compact symbolic interface, contrasted with a verbose Euclidean 4x4 matrix baseline and a non-CGA Compact SE3 control, in a natural-language 3D scene editing pipeline coupling controlled prompting with deterministic geometric execution. Our primary finding concerns compositional fidelity under sequential instruction chains: Simple CGA preserves exact ordered operation chains more reliably than Compact SE3 (97.5% vs 90.0%) at lower completion-token cost. In the powered hard semantic suite, compact representations all exceed the Euclidean 4x4 baseline. These findings have direct implications for real-time natural-language editing in immersive and interactive 3D environments."
+  },
+  {
+    "slug": "2026-neural-gash-engage",
+    "title": "Neural-GASh: A CGA-Based Neural Radiance Prediction Pipeline for Real-Time Shading",
+    "authors": [
+      "Efstratios Geronikolakis",
+      "Manos Kamarianakis",
+      "Antonis Protopsaltis",
+      "George Papagiannakis"
+    ],
+    "date": "2026-06-04",
+    "type": "conference",
+    "featured": true,
+    "venue": "Empowering Novel Geometric Algebra for Graphics and Engineering (ENGAGE 2025), Lecture Notes in Computer Science, vol. 16510, pp. 3-24, Springer. <ins>Geometric Algebra Computing Award</ins>",
+    "doi": "10.1007/978-3-032-22539-9_1",
+    "url": "https://link.springer.com/chapter/10.1007/978-3-032-22539-9_1",
+    "preprint": "Neural_GASh.pdf",
+    "abstract": "This paper presents Neural-GASh, a novel real-time shading pipeline for 3D meshes, that leverages a neural radiance field architecture to perform image-based rendering (IBR) using Conformal Geometric Algebra (CGA)-encoded vertex information as input. Unlike traditional Precomputed Radiance Transfer (PRT) methods, that require expensive offline precomputations, our learned model directly consumes CGA-based representations of vertex positions and normals, enabling dynamic scene shading without precomputation. Integrated seamlessly into the Unity engine, Neural-GASh facilitates accurate shading of animated and deformed 3D meshes, capabilities essential for dynamic, interactive environments. The shading of the scene is implemented within Unity, where rotation of scene lights in terms of Spherical Harmonics is also performed optimally using CGA. This neural field approach is designed to deliver fast and efficient light transport simulation across diverse platforms, including mobile and VR, while preserving high rendering quality. Additionally, we evaluate our method on scenes generated via 3D Gaussian splats, further demonstrating the flexibility and robustness of Neural-GASh in diverse scenarios. Performance is evaluated in comparison to conventional PRT, demonstrating competitive rendering speeds even with complex geometries."
+  },
+  {
+    "slug": "2025-uncanny-valley-arxiv",
+    "title": "The Uncanny Valley in medical simulation-based training: a visual summary",
+    "authors": [
+      "Eleni Grigoriou",
+      "Manos Kamarianakis",
+      "George Papagiannakis"
+    ],
+    "date": "2025-12-30",
+    "type": "preprint",
+    "venue": "arXiv preprint",
+    "doi": "10.48550/arXiv.2512.24240",
+    "url": "https://arxiv.org/abs/2512.24240",
+    "preprint": "Uncanny_Valley.pdf",
+    "abstract": "The purpose of this review article is to provide a bibliographical as well as evidence-based visual guide regarding the effect of the Uncanny Valley (UV) and how it profoundly influences medical virtual reality simulation-based training. The phenomenon, where increasingly realistic virtual humans elicit discomfort due to subtle imperfections, is crucial to understand and address in the context of medical training, where realism and immersion are key to effective learning."
+  },
+  {
+    "slug": "2025-gnn-gash-under-review",
+    "title": "GNN-GASh: Radiance Transfer Prediction for Real-Time Rendering using Neural Networks and Geometric Algebra",
+    "authors": [
+      "Efstratios Geronikolakis",
+      "Manos Kamarianakis",
+      "Antonis Protopsaltis",
+      "George Papagiannakis"
+    ],
+    "date": "2025-12-01",
+    "type": "journal",
+    "featured": true,
+    "draft": true,
+    "venue": "Submitted to Advances in Applied Clifford Algebras (under review)",
+    "preprint": "GNN_GASh.pdf",
+    "abstract": "Precomputed Radiance Transfer (PRT) has long been a cornerstone of real-time rendering, enabling high-fidelity global illumination under complex lighting. However, traditional PRT suffers from prohibitive precomputation costs, limited scalability to high-resolution meshes, and impracticality for dynamic or animated scenes. We introduce GNN-GASh, a neural rendering framework that reformulates PRT within a geometric deep learning paradigm, built on Conformal Geometric Algebra (CGA). By encoding vertex-normal pairs as CGA multivectors and utilizing neural networks to predict radiance transfer coefficients, we bypass the costly precomputation while maintaining physical interpretability. We show that CGA-based encodings improve training stability and expressiveness, that graph neural networks (GNNs), leveraging mesh connectivity, capture self-occlusion and shadowing effects that MLP-based surrogates fail to reproduce, and we integrate the trained models into Unity for real-time rendering, for both static and animated assets. Experimental evaluation across diverse 3D meshes confirms that GNN-GASh reduces precomputation by orders of magnitude while preserving high-quality illumination, including complex shadowing."
+  },
+  {
+    "slug": "2025-shenlong-isemv",
+    "title": "Geometric Algebra Meets Large Language Models: Instruction-Based Transformations of Separate Meshes in 3D, Interactive and Controllable Scenes",
+    "authors": [
+      "Prodromos Kolyvakis",
+      "Manos Kamarianakis",
+      "George Papagiannakis"
+    ],
+    "date": "2025-10-19",
+    "type": "conference",
+    "venue": "2025 IEEE International Symposium on Emerging Metaverse (ISEMV), pp. 36-45",
+    "doi": "10.1109/ISEMV67326.2025.00018",
+    "url": "https://doi.org/10.1109/ISEMV67326.2025.00018",
+    "preprint": "Shenlong.pdf",
+    "abstract": "This paper introduces a novel integration of Large Language Models (LLMs) with Conformal Geometric Algebra (CGA) to revolutionize controllable 3D scene editing, particularly for object repositioning tasks, which traditionally requires intricate manual processes and specialized expertise. These conventional methods typically suffer from reliance on large training datasets or lack a formalized language for precise edits. Utilizing CGA as a robust formal language, our system, Shenlong, precisely models spatial transformations necessary for accurate object repositioning. Leveraging the zero-shot learning capabilities of pre-trained LLMs, Shenlong translates natural language instructions into CGA operations which are then applied to the scene, facilitating exact spatial transformations within 3D scenes without the need for specialized pre-training. Implemented in a realistic simulation environment, Shenlong ensures compatibility with existing graphics pipelines. To accurately assess the impact of CGA, we benchmark against robust Euclidean Space baselines, evaluating both latency and accuracy. Comparative performance evaluations indicate that Shenlong significantly reduces LLM response times by 16% and boosts success rates by 9.6% on average compared to the traditional methods. Notably, Shenlong achieves a 100% perfect success rate in common practical queries, a benchmark where other systems fall short. These advancements underscore Shenlong's potential to democratize 3D scene editing, enhancing accessibility and fostering innovation across sectors such as education, digital entertainment, and virtual reality."
+  },
+  {
+    "slug": "2025-ireact-eg2025-short",
+    "title": "Non-linear, Team-based VR Training for Cardiac Arrest Care with enhanced CRM Toolkit",
+    "authors": [
+      "Mike Kentros",
+      "Manos Kamarianakis",
+      "Michael Cole",
+      "Vitaliy Popov",
+      "Antonis Protopsaltis",
+      "George Papagiannakis"
+    ],
+    "date": "2025-05-01",
+    "type": "conference",
+    "venue": "Eurographics 2025 - Short Papers, The Eurographics Association",
+    "doi": "10.2312/egs.20251054",
+    "url": "https://diglib.eg.org/items/d1d6900f-ef5d-4ccd-87e8-07d6e3d6a46e",
+    "preprint": "iREACT.pdf",
+    "abstract": "This paper introduces iREACT, a novel VR simulation addressing key limitations in traditional cardiac arrest (CA) training. Conventional methods struggle to replicate the dynamic nature of real CA events, hindering Crew Resource Management (CRM) skill development. iREACT provides a non-linear, collaborative environment where teams respond to changing patient states, mirroring real CA complexities. By capturing multi-modal data (user actions, cognitive load, visual gaze) and offering real-time and post-session feedback, iREACT enhances CRM assessment beyond traditional methods. A formative evaluation with medical experts underscores its usability and educational value, with potential applications in other high-stakes training scenarios to improve teamwork, communication, and decision-making."
+  },
+  {
+    "slug": "2024-gaunity-engage",
+    "title": "GA-Unity: A Production-Ready Unity Package for Seamless Integration of Geometric Algebra in Networked Collaborative Applications",
+    "authors": [
+      "Manos Kamarianakis",
+      "Nick Lydatakis",
+      "George Papagiannakis"
+    ],
+    "date": "2025-02-25",
+    "type": "conference",
+    "featured": true,
+    "venue": "In Advances in Computer Graphics (CGI 2024, ENGAGE Workshop), Lecture Notes in Computer Science, vol. 15340, pp. 349-363, Springer Nature Switzerland, 2025. <ins>Best Paper and Presentation Award, Best Application Award</ins>",
+    "doi": "10.1007/978-3-031-82024-3_27",
+    "url": "https://link.springer.com/chapter/10.1007/978-3-031-82024-3_27",
+    "preprint": "GA_Unity.pdf",
+    "abstract": "This paper introduces GA-Unity, the first Unity package specifically designed for seamless integration of Geometric Algebra (GA) into collaborative networked applications. Indeed, in such contexts, it has been demonstrated that using multivectors for interpolation between transmitted poses reduces runtime by 16% and bandwidth usage by an average of 50% compared to traditional representation forms (vectors and quaternions); we demonstrate that GA-Unity further enhances runtime performance. Tailored for 3D Conformal Geometric Algebra, GA-Unity also offers an intuitive interface within the Unity game engine, simplifying GA integration for researchers and programmers. By eliminating the need for users to develop GA functionalities from scratch, GA-Unity expedites GA experimentation and implementation processes. Its seamless integration enables easy representation of transformation properties using multivectors, facilitating deformations and interpolations without necessitating modifications to the rendering pipeline. Furthermore, its graphical interface establishes a GA playground for developers within the familiar confines of a modern game engine. In summary, GA-Unity represents a significant advancement in GA accessibility and usability, particularly in collaborative networked environments, empowering innovation and facilitating widespread adoption across various research and programming domains while upholding high-performance standards."
+  },
+  {
+    "slug": "2024-pygandalf-siggraph-asia",
+    "title": "pyGANDALF - An open-source Geometric, ANimation, Directed, Algorithmic, Learning Framework for Computer Graphics",
+    "authors": [
+      "John Petropoulos",
+      "Manos Kamarianakis",
+      "Antonis Protopsaltis",
+      "George Papagiannakis"
+    ],
+    "date": "2024-12-01",
+    "type": "conference",
+    "featured": true,
+    "venue": "<em>SIGGRAPH Asia 2024 Educator's Forum</em> <ins>Best Education Paper Award</ins>",
+    "doi": "10.1145/3680533.3697057",
+    "url": "https://doi.org/10.1145/3680533.3697057",
+    "preprint": "pyGANDALF.pdf",
+    "abstract": "In computer graphics (CG) education, the challenge of finding modern, versatile tools is significant, particularly when integrating both legacy and advanced technologies. Traditional frameworks, often reliant on solid, yet outdated APIs like OpenGL, limit the exploration of cutting-edge graphics techniques. To address this, we introduce pyGANDALF, a unique, lightweight, open-source CG framework built on three pillars: Entity-Component-System (ECS) architecture, Python programming, and WebGPU integration. This combination sets pyGANDALF apart by providing a streamlined ECS design with an editor layer, compatibility with WebGPU for state-of-the-art features like compute and ray tracing pipelines, and a programmer-friendly Python environment. The framework supports modern features, such as Physically Based Rendering (PBR) capabilities and integration with Universal Scene Description (USD) formats, making it suitable for both educational demonstrations and real-world applications. Evaluations by expert users confirmed that pyGANDALF effectively balances ease of use with advanced functionality, preparing students for contemporary CG development challenges."
+  },
+  {
+    "slug": "2024-fidal-paper",
+    "title": "Experiences and Challenges on Testing and Validating Network Aware PPDR XR Applications for 5G Advanced Networks",
+    "authors": [
+      "Panagiotis Papaioannou",
+      "Manos Kamarianakis",
+      "Antonis Protopsaltis",
+      "Leonidas Perlepes",
+      "Ioannis Chasiotis",
+      "Evangelia Milolidaki",
+      "George Margetis",
+      "George Papagiannakis",
+      "Constantine Stephanidis",
+      "Christos Tranoris"
+    ],
+    "date": "2024-10-01",
+    "type": "conference",
+    "venue": "<em>Proceedings of the 2024 IEEE Future Networks World Forum (FNWF)</em>",
+    "preprint": "IEEE_FNWF_2024.pdf"
+  },
+  {
+    "slug": "2024-srs-cgi",
+    "title": "Vr isle academy: a vr digital twin approach for robotic surgical skill development",
+    "authors": [
+      "Achilleas Filippidis",
+      "Nikolaos Marmaras",
+      "Michael Maravgakis",
+      "Alexandra Plexousaki",
+      "Manos Kamarianakis",
+      "George Papagiannakis"
+    ],
+    "date": "2024-07-01",
+    "type": "conference",
+    "featured": true,
+    "venue": "Springer International Publishing (to appear), Presented at CGI 2024",
+    "doi": "10.48550/arXiv.2406.00002",
+    "url": "http://arxiv.org/abs/2406.00002",
+    "preprint": "VR_Isle_Academy.pdf",
+    "abstract": "Contemporary progress in the field of robotics, marked by improved efficiency and stability, has paved the way for the global adoption of surgical robotic systems (SRS). While these systems enhance surgeons' skills by offering a more accurate and less invasive approach to operations, they come at a considerable cost. Moreover, SRS components often involve heavy machinery, making the training process challenging due to limited access to such equipment. In this paper we introduce a cost-effective way to facilitate training for a simulator of a SRS via a portable, device-agnostic, ultra realistic simulation with hand tracking and feet tracking support. Error assessment is accessible in both real-time and offline, which enables the monitoring and tracking of users' performance. The VR application has been objectively evaluated by several untrained testers showcasing significant reduction in error metrics as the number of training sessions increases. This indicates that the proposed VR application denoted as VR Isle Academy operates efficiently, improving the robot - controlling skills of the testers in an intuitive and immersive way towards reducing the learning curve at minimal cost."
+  },
+  {
+    "slug": "2024-computational-medical-xr-cgi",
+    "title": "A computational medical XR discipline",
+    "authors": [
+      "George Papagiannakis",
+      "Walter Greenleaf",
+      "Michael Cole",
+      "Mark Zhang",
+      "Rabi Datta",
+      "Mathias Delahaye",
+      "Eleni Grigoriou",
+      "Manos Kamarianakis",
+      "Antonis Protopsaltis",
+      "Philippe Bijlenga",
+      "Nadia Magnenat-Thalmann",
+      "Eleftherios Tsiridis",
+      "Eustathios Kenanidis",
+      "Kyriakos Vamvakidis",
+      "Ioannis Koutelidakis",
+      "Oliver A. Kannape"
+    ],
+    "date": "2024-07-01",
+    "type": "conference",
+    "venue": "Springer International Publishing (to appear), Presented at CGI 2024",
+    "doi": "10.48550/arXiv.2108.04136",
+    "url": "http://arxiv.org/abs/2108.04136",
+    "preprint": "medical_XR.pdf",
+    "abstract": "Computational Medical Extended Reality (CMXR), brings together life sciences and neuroscience with mathematics, engineering and computer science. It unifies computational science (scientific computing) with intelligent extended reality and spatial computing for the medical field. It significantly differs from previous \\\"Clinical XR\\\" or \\\"Medical XR\\\" terms, as it is focusing on how to integrate computational methods from neural simulation to computational geometry, computational vision and computer graphics with deep learning models to solve specific hard problems in medicine and neuroscience: from low/no-code/genAI authoring platforms to deep learning XR systems for training, planning, operative navigation, therapy and rehabilitation."
+  },
+  {
+    "slug": "2024-physics-dissection-eg2024",
+    "title": "Dissection of XR Physics Engine into a Cloud-native Service",
+    "authors": [
+      "Antonis Protopsaltis",
+      "George Kokiadis",
+      "Maria Pateraki",
+      "Manos Kamarianakis",
+      "Michalis Morfiadakis",
+      "George Papagiannakis"
+    ],
+    "date": "2024-02-01",
+    "type": "preprint",
+    "featured": true,
+    "venue": "Preprint",
+    "preprint": "Physics_Dissection.pdf",
+    "abstract": "This paper addresses the demand for realistic physics simulations in collaborative Extended Reality (XR) experiences, particularly in gamified applications for untethered Head-Mounted Displays (HMDs). We propose optimizing the physics computations workload of modern game engines, by offloading computations to edge/cloud resources, serving multiple XR users in a 1-N fashion. Performance experiments with 25 users show improved rendering times under optimal network conditions, establishing thresholds for network latency and packet loss to maintain Quality of Experience (QoE) in XR applications. This approach enhances HMD battery life and user mobility, contributing to the advancement of realism and interactivity in XR environments."
+  },
+  {
+    "slug": "2024-5gepicentre-paper",
+    "title": "A network application approach towards 5G and beyond critical communications use cases",
+    "authors": [
+      "Konstantinos C. Apostolakis",
+      "Barbara Valera-Muros",
+      "Nicola di Pietro",
+      "Pablo Garrido",
+      "Daniel del Teso",
+      "Manos Kamarianakis",
+      "Pedro R. Tomas",
+      "Hamzeh Khalili",
+      "Laura Panizo",
+      "Almudena Díaz Zayas",
+      "Antonis Protopsaltis",
+      "George Margetis",
+      "Josep Mangues-Bafalluy",
+      "Manuel Requena-Esteso",
+      "André S. Gomes",
+      "Luís Cordeiro",
+      "George Papagiannakis",
+      "Constantine Stephanidis"
+    ],
+    "date": "2024-01-01",
+    "type": "journal",
+    "venue": "<em>Frontiers in Communications and Networks</em>",
+    "doi": "10.3389/frcmn.2024.1286660",
+    "url": "https://www.frontiersin.org/journals/communications-and-networks/articles/10.3389/frcmn.2024.1286660",
+    "preprint": "2024_5GEPICENTRE_paper.pdf",
+    "abstract": "<p>Low latency and high bandwidth heralded with 5G networks will allow transmission of large amounts of Mission-Critical data over a short time period. 5G hence unlocks several capabilities for novel Public Protection and Disaster Relief (PPDR) applications, developed to support first responders in making faster and more accurate decisions during times of crisis. As various research initiatives are giving shape to the <italic>Network Application</italic> ecosystem as an interaction layer between vertical applications and the network control plane, in this article we explore how this concept can unlock finer network service management capabilities that can be leveraged by PPDR solution developers. In particular, we elaborate on the role of Network Applications as means for developers to assure prioritization of specific emergency flows of data, such as high-definition video transmission from PPDR field users to remote operators. To demonstrate this potential in future PPDR-over-5G services, we delve into the transfer of network-intensive PPDR solutions to the Network Application model. We then explore novelties in Network Application experimentation platforms, aiming to streamline development and deployment of such integrated systems across existing 5G infrastructures, by providing the reliability and multi-cluster environments they require.</p>"
+  },
+  {
+    "slug": "2023-ga-survey-wiley",
+    "title": "Survey of new applications of geometric algebra",
+    "authors": [
+      "Eckhard Hitzer",
+      "Manos Kamarianakis",
+      "George Papagiannakis",
+      "Petr Vašík"
+    ],
+    "date": "2023-07-31",
+    "type": "journal",
+    "venue": "<em>Mathematical Methods in the Applied Sciences</em>",
+    "doi": "10.1002/mma.9575",
+    "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/mma.9575",
+    "preprint": "GASurvey.pdf",
+    "abstract": "This survey introduces 101 new publications on applications of Clifford's geometric algebras (GAs) newly published during 2022 (until mid-January 2023). The selection of papers is based on a comprehensive search with Dimensions.ai, followed by detailed screening and clustering. Readers will learn about the use of GA for mathematics, computation, surface representations, geometry, image, and signal processing, computing and software, quantum computing, data processing, neural networks, medical science, physics, electric engineering, control and robotics."
+  },
+  {
+    "slug": "2023-unisg_ga-engage",
+    "title": "UniSG^GA: A 3D Scenegraph Powered by Geometric Algebra Unifying Geometry, Behavior and GNNs towards Generative AI",
+    "authors": [
+      "Manos Kamarianakis",
+      "Antonis Protopsaltis",
+      "Dimitris Angelis",
+      "Paul Zikas",
+      "Mike Kentros",
+      "George Papagiannakis"
+    ],
+    "date": "2023-06-18",
+    "type": "preprint",
+    "url": "http://arxiv.org/abs/2306.10621",
+    "preprint": "UniSG_GA.pdf"
+  },
+  {
+    "slug": "2023-unisg-arxiv",
+    "title": "UniSG: Unifying Entity-Component-Systems, 3D & Learning Scenegraphs with GNNs for Generative AI",
+    "authors": [
+      "Paul Zikas",
+      "Mike Kentros",
+      "Dimitris Angelis",
+      "Antonis Protopsaltis",
+      "Manos Kamarianakis",
+      "George Papagiannakis"
+    ],
+    "date": "2023-05-01",
+    "type": "preprint",
+    "doi": "10.22541/au.168295736.63550013/v1",
+    "url": "https://www.authorea.com/users/612130/articles/640226-unisg-unifying-entity-component-systems-3d-learning-scenegraphs-with-gnns-for-generative-ai?commit=9f552919f93dc457c6ecc14d3f48973bbb6db7c5",
+    "preprint": "UniSG.pdf"
+  },
+  {
+    "slug": "2023-mages-4.0-ieee-cga",
+    "title": "MAGES 4.0: Accelerating the World’s Transition to VR Training and Democratizing the Authoring of the Medical Metaverse",
+    "authors": [
+      "Paul Zikas",
+      "Antonis Protopsaltis",
+      "Nick Lydatakis",
+      "Mike Kentros",
+      "Stratos Geronikolakis",
+      "Steve Kateros",
+      "Manos Kamarianakis",
+      "Giannis Evangelou",
+      "Achilleas Filippidis",
+      "Eleni Grigoriou",
+      "Dimitris Angelis",
+      "Michail Tamiolakis",
+      "Michael Dodis",
+      "George Kokiadis",
+      "John Petropoulos",
+      "Maria Pateraki",
+      "George Papagiannakis"
+    ],
+    "date": "2023-03-01",
+    "type": "journal",
+    "doi": "10.1109/MCG.2023.3242686",
+    "url": "https://ieeexplore.ieee.org/document/10038619/",
+    "preprint": "MAGES_4.pdf"
+  },
+  {
+    "slug": "2023-less-is-more-aaca",
+    "title": "Less Is More: Efficient Networked VR Transformation Handling Using Geometric Algebra",
+    "authors": [
+      "Manos Kamarianakis",
+      "Ilias Chrysovergis",
+      "Nick Lydatakis",
+      "Mike Kentros",
+      "George Papagiannakis"
+    ],
+    "date": "2023-02-01",
+    "type": "book-section",
+    "doi": "10.1007/s00006-022-01253-9",
+    "url": "https://link.springer.com/10.1007/s00006-022-01253-9",
+    "preprint": "LessIsMore.pdf"
+  },
+  {
+    "slug": "2023-elements-eg2023-education",
+    "title": "Project Elements: A Computational Entity-component-system in a Scene-graph Pythonic Framework, for a Neural, Geometric Computer Graphics Curriculum",
+    "authors": [
+      "George Papagiannakis",
+      "Manos Kamarianakis",
+      "Antonis Protopsaltis",
+      "Dimitris Angelis",
+      "Paul Zikas"
+    ],
+    "date": "2023-01-01",
+    "type": "conference",
+    "venue": "<em>The Eurographics Association</em>",
+    "doi": "10.2312/EGED.20231015",
+    "url": "https://diglib.eg.org/handle/10.2312/eged20231015",
+    "preprint": "elements.pdf"
+  },
+  {
+    "slug": "2023-ar-assisted-surgical-care-ieee-camad-2022",
+    "title": "AR-Assisted Surgical Care via 5G Networks for First Aid Responders",
+    "authors": [
+      "Manos Kamarianakis",
+      "Antonis Protopsaltis",
+      "George Papagiannakis"
+    ],
+    "date": "2023-01-01",
+    "type": "conference",
+    "venue": "<em>arXiv</em>",
+    "doi": "10.48550/ARXIV.2303.00458",
+    "url": "https://arxiv.org/abs/2303.00458",
+    "preprint": "CAMAD_2022.pdf"
+  },
+  {
+    "slug": "2022-notes-on-decidability-rml",
+    "title": "Notes on the Decidability of Addition and the Frobenius Map for Polynomials and Rational Functions",
+    "authors": [
+      "Dimitra Chompitaki",
+      "Manos Kamarianakis",
+      "Thanases Pheidas"
+    ],
+    "date": "2022-11-28",
+    "type": "journal",
+    "doi": "10.4467/20842589RM.22.004.16661",
+    "url": "https://www.ejournals.eu/rml/Number-57/art/22415/",
+    "preprint": "notes_decidability.pdf"
+  },
+  {
+    "slug": "2022-vr-recorder-siggraph-2022-posters",
+    "title": "Recording and Replaying Psychomotor User Actions in VR",
+    "authors": [
+      "Manos Kamarianakis",
+      "Ilias Chrysovergis",
+      "Mike Kentros",
+      "George Papagiannakis"
+    ],
+    "date": "2022-07-27",
+    "type": "conference",
+    "venue": "<em>ACM SIGGRAPH 2022 Posters</em>",
+    "doi": "10.1145/3532719.3543253",
+    "url": "https://dl.acm.org/doi/10.1145/3532719.3543253",
+    "preprint": "VRR.pdf"
+  },
+  {
+    "slug": "2022-editorial-frontiers-vr",
+    "title": "Editorial: New Virtual Reality and Spatial Computing Applications to Empower, Upskill and Reskill Medical Professionals in a Post-Pandemic Era",
+    "authors": [
+      "George Papagiannakis",
+      "Manos Kamarianakis",
+      "Thomas C. Sauter",
+      "Alan Chalmers",
+      "Joan Lasenby",
+      "Daniele Di Lernia",
+      "Walter Greenleaf"
+    ],
+    "date": "2022-03-30",
+    "type": "journal",
+    "featured": true,
+    "venue": "Frontiers in Virtual Reality, vol. 3, 877494",
+    "doi": "10.3389/frvir.2022.877494",
+    "url": "https://doi.org/10.3389/frvir.2022.877494",
+    "preprint": "Editorial_Frontiers.pdf"
+  },
+  {
+    "slug": "2022-vr-swab-testing-frontiers",
+    "title": "Virtual Reality Medical Training for COVID-19 Swab Testing and Proper Handling of Personal Protective Equipment: Development and Usability",
+    "authors": [
+      "Paul Zikas",
+      "Steve Kateros",
+      "Nick Lydatakis",
+      "Mike Kentros",
+      "Efstratios Geronikolakis",
+      "Manos Kamarianakis",
+      "Giannis Evangelou",
+      "Ioanna Kartsonaki",
+      "Achilles Apostolou",
+      "Tanja Birrenbach",
+      "Aristomenis K. Exadaktylos",
+      "Thomas C. Sauter",
+      "George Papapagiannakis"
+    ],
+    "date": "2022-02-04",
+    "type": "journal",
+    "doi": "10.3389/frvir.2021.740197",
+    "url": "https://www.frontiersin.org/articles/10.3389/frvir.2021.740197/full",
+    "preprint": "frontiers2022.pdf"
+  },
+  {
+    "slug": "2022-surgical-cuttings-cnn-arxiv",
+    "title": "Assessing Unconstrained Surgical Cuttings in VR Using CNNs",
+    "authors": [
+      "Ilias Chrysovergis",
+      "Manos Kamarianakis",
+      "Mike Kentros",
+      "Dimitris Angelis",
+      "Antonis Protopsaltis",
+      "George Papagiannakis"
+    ],
+    "date": "2022-01-01",
+    "type": "preprint",
+    "venue": "<em>arXiv</em>",
+    "doi": "10.48550/ARXIV.2205.00934",
+    "url": "https://arxiv.org/abs/2205.00934",
+    "preprint": "CNN.pdf"
+  },
+  {
+    "slug": "2022-realistic-softbody-tearing-arxiv",
+    "title": "Realistic Soft-Body Tearing under 10ms in VR",
+    "authors": [
+      "Manos Kamarianakis",
+      "Antonis Protopsaltis",
+      "Michail Tamiolakis",
+      "George Papagiannakis"
+    ],
+    "date": "2022-01-01",
+    "type": "preprint",
+    "venue": "<em>arXiv</em>",
+    "doi": "10.48550/ARXIV.2205.00914",
+    "url": "https://arxiv.org/abs/2205.00914",
+    "preprint": "Realistic_soft_body.pdf"
+  },
+  {
+    "slug": "2022-progressive-tearing-and-cutting-egve-2022",
+    "title": "Progressive Tearing and Cutting of Soft-bodies in High-performance Virtual Reality",
+    "authors": [
+      "Manos Kamarianakis",
+      "Antonis Protopsaltis",
+      "Dimitris Angelis",
+      "Michail Tamiolakis",
+      "George Papagiannakis"
+    ],
+    "date": "2022-01-01",
+    "type": "conference",
+    "venue": "<em>The Eurographics Association</em>",
+    "doi": "10.2312/EGVE.20221275",
+    "url": "https://diglib.eg.org/handle/10.2312/egve20221275",
+    "preprint": "progressive_tearing.pdf"
+  },
+  {
+    "slug": "2022-cloud-based-xr-jnna",
+    "title": "Cloud-Based XR Services: A Survey on Relevant Challenges and Enabling Technologies",
+    "authors": [
+      "Theodoros Theodoropoulos",
+      "Antonios Makris",
+      "Abderrahmane Boudi",
+      "Tarik Taleb",
+      "Uwe Herzog",
+      "Luis Rosa",
+      "Luis Cordeiro",
+      "Konstantinos Tserpes",
+      "Elena Spatafora",
+      "Alessandro Romussi",
+      "Enrico Zschau",
+      "Manos Kamarianakis",
+      "Antonis Protopsaltis",
+      "George Papagiannakis",
+      "Patrizio Dazzi"
+    ],
+    "date": "2022-01-01",
+    "type": "journal",
+    "doi": "10.33969/J-NaNA.2022.020101",
+    "url": "https://iecscience.org/jpapers/100",
+    "preprint": "cloud.pdf"
+  },
+  {
+    "slug": "2021-cloud-holography-cloudnet",
+    "title": "Cloud for Holography and Augmented Reality",
+    "authors": [
+      "Antonios Makris",
+      "Abderrahmane Boudi",
+      "Massimo Coppola",
+      "Luis Cordeiro",
+      "Massimiliano Corsini",
+      "Patrizio Dazzi",
+      "Ferran Diego Andilla",
+      "Yago Gonzalez Rozas",
+      "Manos Kamarianakis",
+      "Maria Pateraki",
+      "Thu Le Pham",
+      "Antonis Protopsaltis",
+      "Aravindh Raman",
+      "Alessandro Romussi",
+      "Luis Rosa",
+      "Elena Spatafora",
+      "Tarik Taleb",
+      "Theodoros Theodoropoulos",
+      "Konstantinos Tserpes",
+      "Enrico Zschau",
+      "Uwe Herzog"
+    ],
+    "date": "2021-11-08",
+    "type": "conference",
+    "venue": "<em>2021 IEEE 10th International Conference on Cloud Networking (CloudNet)</em>",
+    "doi": "10.1109/CloudNet53349.2021.9657125",
+    "url": "https://ieeexplore.ieee.org/document/9657125/",
+    "preprint": "Cloud_for_Holography_and_Augmented_Reality.pdf"
+  },
+  {
+    "slug": "2021-deep-cut-arxiv",
+    "title": "‘Deep Cut‘: An All-in-One Geometric Algorithm for Unconstrained Cut, Tear and Drill of Soft-bodies in Mobile VR.",
+    "authors": [
+      "Manos Kamarianakis",
+      "Nick Lydatakis",
+      "Antonis Protopsaltis",
+      "John Petropoulos",
+      "Michail Tamiolakis",
+      "Paul Zikas",
+      "George Papagiannakis",
+      "George Papagiannakis"
+    ],
+    "date": "2021-08-11",
+    "type": "preprint",
+    "doi": "10.48550/ARXIV.2107.11266",
+    "url": "https://arxiv.org/abs/2108.05281",
+    "preprint": "DeepCut.pdf"
+  },
+  {
+    "slug": "2021-cvrsb-siggraph-2021-immersive-pavilion",
+    "title": "Covid-19 - VR Strikes Back: Innovative Medical VR Training",
+    "authors": [
+      "Paul Zikas",
+      "Manos Kamarianakis",
+      "Ioanna Kartsonaki",
+      "Nick Lydatakis",
+      "Steve Kateros",
+      "Mike Kentros",
+      "Efstratios Geronikolakis",
+      "Giannis Evangelou",
+      "Achilles Apostolou",
+      "Paolo Alejandro Alejandro Catilo",
+      "George Papagiannakis"
+    ],
+    "date": "2021-08-05",
+    "type": "conference",
+    "venue": "<em>ACM SIGGRAPH 2021 Immersive Pavilion</em>",
+    "doi": "10.1145/3450615.3464546",
+    "url": "https://dl.acm.org/doi/10.1145/3450615.3464546",
+    "preprint": "cvrsb.pdf"
+  },
+  {
+    "slug": "2021-decidability-panhellenic-logic-symposium",
+    "title": "Decidability of the theory of addition and the Frobenius map in certain rings of rational functions",
+    "authors": [
+      "Dimitra Chompitaki",
+      "Manos Kamarianakis",
+      "Thanases Pheidas"
+    ],
+    "date": "2021-08-01",
+    "type": "conference",
+    "featured": true,
+    "venue": "Panhellenic Logic Symposium, August 2021",
+    "preprint": "Decidability_PLS.pdf",
+    "abstract": "We prove model completeness for the theory of addition and the Frobenius map for certain subrings of rational functions in positive characteristic. More precisely: Let p be a prime number, F_p the prime field with p elements, F a field algebraic over F_p and z a variable. We show that the structures of rings R, which are generated over F[z] by adjoining a finite set of inverses of irreducible polynomials of F[z] (e.g., R = F_p[z, 1/z]), with addition, the Frobenius map x -> x^p and the predicate 'in F' - together with function symbols and constants that allow building all elements of F_p[z] - are model complete, i.e., each formula is equivalent to an existential formula. Further, we show that in these structures all questions, i.e., first order sentences, about the rings R may be, constructively, translated into questions about F."
+  },
+  {
+    "slug": "2021-all-in-one-aaca",
+    "title": "An All-in-One Geometric Algorithm for Cutting, Tearing, and Drilling Deformable Models",
+    "authors": [
+      "Manos Kamarianakis",
+      "George Papagiannakis"
+    ],
+    "date": "2021-07-01",
+    "type": "book-section",
+    "doi": "10.1007/s00006-021-01151-6",
+    "url": "https://link.springer.com/10.1007/s00006-021-01151-6",
+    "preprint": "All_In_One.pdf"
+  },
+  {
+    "slug": "2021-never-drop-the-ball-acg",
+    "title": "Never ‘Drop the Ball’ in the Operating Room: An Efficient Hand-Based VR HMD Controller Interpolation Algorithm, for Collaborative, Networked Virtual Environments",
+    "authors": [
+      "Manos Kamarianakis",
+      "Nick Lydatakis",
+      "George Papagiannakis"
+    ],
+    "date": "2021-01-01",
+    "type": "book-section",
+    "venue": "<em>Advances in Computer Graphics</em>",
+    "doi": "10.1007/978-3-030-89029-2_52",
+    "url": "https://link.springer.com/10.1007/978-3-030-89029-2_52",
+    "preprint": "NeverDroptheBall.pdf"
+  },
+  {
+    "slug": "2021-decidability-theory-arxiv",
+    "title": "Decidability of the Theory of Addition and the Frobenius Map in Rings of Rational Functions",
+    "authors": [
+      "Dimitra Chompitaki",
+      "Manos Kamarianakis",
+      "Thanases Pheidas"
+    ],
+    "date": "2021-01-01",
+    "type": "preprint",
+    "venue": "<em>arXiv</em>",
+    "doi": "10.48550/ARXIV.2107.11266",
+    "url": "https://arxiv.org/abs/2107.11266",
+    "preprint": "DecidabilityFull.pdf"
+  },
+  {
+    "slug": "2020-mages-3.0-siggraph-2020-immersive-pavilion",
+    "title": "MAGES 3.0: Tying the Knot of Medical VR",
+    "authors": [
+      "George Papagiannakis",
+      "Paul Zikas",
+      "Nick Lydatakis",
+      "Steve Kateros",
+      "Mike Kentros",
+      "Efstratios Geronikolakis",
+      "Manos Kamarianakis",
+      "Ioanna Kartsonaki",
+      "Giannis Evangelou"
+    ],
+    "date": "2020-08-17",
+    "type": "conference",
+    "venue": "<em>ACM SIGGRAPH 2020 Immersive Pavilion</em>",
+    "doi": "10.1145/3388536.3407888",
+    "url": "https://dl.acm.org/doi/10.1145/3388536.3407888",
+    "preprint": "mages3.pdf"
+  },
+  {
+    "slug": "2018-apollonius-predicates-thesis",
+    "title": "Predicates of the 3D Apollonius Diagram",
+    "authors": [
+      "Manos Kamarianakis"
+    ],
+    "date": "2020-07-13",
+    "type": "thesis",
+    "url": "http://arxiv.org/abs/2007.06658",
+    "preprint": "phd_thesis.pdf"
+  },
+  {
+    "slug": "2020-deform-cut-and-tear-engage",
+    "title": "Deform, Cut and Tear a Skinned Model Using Conformal Geometric Algebra",
+    "authors": [
+      "Manos Kamarianakis",
+      "George Papagiannakis"
+    ],
+    "date": "2020-01-01",
+    "type": "conference",
+    "venue": "<em>Advances in Computer Graphics</em>",
+    "doi": "10.1007/978-3-030-61864-3_37",
+    "url": "https://arxiv.org/abs/2007.04464",
+    "preprint": "deform_cut_tear.pdf",
+    "abstract": "In this work, we present a novel, integrated rigged character simulation framework in Conformal Geometric Algebra (CGA) that supports, for the first time, real-time cuts and tears, before and/or after the animation, while maintaining deformation topology. The purpose of using CGA is to lift several restrictions posed by current state-of-the-art character animation & deformation methods. Previous implementations originally required weighted matrices to perform deformations, whereas, in the current state-of-the-art, dual-quaternions handle both rotations and translations, but cannot handle dilations. CGA is a suitable extension of dual-quaternion algebra that amends these two major previous shortcomings: the need to constantly transmute between matrices and dual-quaternions as well as the inability to properly dilate a model during animation. Our CGA algorithm also provides easy interpolation and application of all deformations in each intermediate steps, all within the same geometric framework. Furthermore we also present two novel algorithms that enable cutting and tearing of the input rigged, animated model, while the output model can be further re-deformed. These interactive, real-time cut and tear operations can enable a new suite of applications, especially under the scope of a medical surgical simulation."
+  },
+  {
+    "slug": "2018-edgeconflict-predicate-voronoi",
+    "title": "The EdgeConflict Predicate in the 3D Apollonius Diagram",
+    "authors": [
+      "Manos Kamarianakis"
+    ],
+    "date": "2018-11-16",
+    "type": "conference",
+    "url": "http://arxiv.org/abs/1811.06504"
+  },
+  {
+    "slug": "2012-incircle-predicate-eurocg-2012",
+    "title": "Analysis of the textsfIncircle predicate for the Euclidean Voronoi diagram of axes-aligned line segments",
+    "authors": [
+      "Manos N. Kamarianakis",
+      "Menelaos I. Karavelas"
+    ],
+    "date": "2012-03-01",
+    "type": "conference",
+    "venue": "<em>Proceedings of the 28th European Workshop on Computational Geometry (EuroCG 2012)</em>",
+    "url": "http://arxiv.org/abs/1107.5204",
+    "preprint": "eurocg2012.pdf"
+  },
+  {
+    "slug": "2011-predicates-voronoi-msc-thesis",
+    "title": "Predicates for the Euclidean Voronoi Diagram of Axis-Aligned and Ortho-45 Line Segments",
+    "authors": [
+      "Manos Kamarianakis"
+    ],
+    "date": "2011-09-16",
+    "type": "thesis",
+    "featured": true,
+    "venue": "MSc Thesis, University of Crete. Supervisor: Menelaos Karavelas",
+    "url": "https://arxiv.org/abs/1107.5204",
+    "preprint": "MSc_thesis.pdf"
+  }
+]
