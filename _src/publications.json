@@ -26,6 +26,7 @@
     ],
     "date": "2026-07-01",
     "type": "conference",
+    "featured": true,
     "venue": "CGI 2026 ENGAGE Workshop, London (to appear). <ins>Geometric Algebra Computing Award</ins>"
   },
   {
@@ -55,7 +56,6 @@
     ],
     "date": "2026-06-04",
     "type": "conference",
-    "featured": true,
     "venue": "Empowering Novel Geometric Algebra for Graphics and Engineering (ENGAGE 2025), Lecture Notes in Computer Science, vol. 16510, pp. 3-24, Springer. <ins>Geometric Algebra Computing Award</ins>",
     "doi": "10.1007/978-3-032-22539-9_1",
     "url": "https://link.springer.com/chapter/10.1007/978-3-032-22539-9_1",
